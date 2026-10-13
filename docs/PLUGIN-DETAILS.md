@@ -53,7 +53,10 @@ automatic updates).
 `NOVA_SECRET_GATE_MODE`, `NOVA_DANGER_GATE_MODE`, `NOVA_INSECURE_GATE_MODE`, `NOVA_DONE_GATE_MODE` =
 `enforce` (default) · `warn` · `off` — `NOVA_BACKUP_MODE` = `warn` (default) · `enforce` · `off` —
 `NOVA_ACTIVITY_LOG`, `NOVA_ANNOTATION_MODE`, `NOVA_SESSION_CONTEXT` = `on`/`off` — `NOVA_LANG=ms` for Bahasa
-Malaysia — `NOVA_BACKUP_KEEP_DAYS` (14), `NOVA_LOG_KEEP_DAYS` (90), `NOVA_BACKUP_MAX_MB` (20). Set them in
+Malaysia — `NOVA_APPRECIATION` = `on`/`off` (**default off**: adds one line at session start thanking the
+agent for its work, in the session language; it states plainly that it is not approval and not proof of
+done, so it cannot be read as a done-gate) — `NOVA_BACKUP_KEEP_DAYS` (14), `NOVA_LOG_KEEP_DAYS` (90),
+`NOVA_BACKUP_MAX_MB` (20). Set them in
 Claude Code settings `"env"` (a lab admin can pin them for every account in managed settings).
 
 ## Honest limits

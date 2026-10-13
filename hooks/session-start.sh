@@ -74,4 +74,26 @@ EOF
     echo "No project brief yet — /nova-init sets one up (continuity across sessions and machines)."
   fi
 fi
+
+# ── operator appreciation (OPT-IN · default off) ─────────────────────────────
+# [CHANGE 2026-10-14] what: optional one-line appreciation from the operator to the agent at session
+#   start, in the session language · why: an operator who wants to thank the agent should be able to,
+#   and an honest "I could not verify" deserves the same thanks as a success — so the line states
+#   explicitly that it is NOT approval and NOT proof of done, which stops it being read as a done-gate
+#   or used to soften a report · default OFF because a shared plugin must not add unrequested text to
+#   anyone's session context · verify: NOVA_APPRECIATION=on prints it in the session language; unset
+#   prints nothing and the rest of the output stays byte-identical.
+if [ "$(nova_mode NOVA_APPRECIATION off)" != off ]; then
+  if [ "$(nova_lang)" = ms ]; then
+    cat <<'EOF'
+Penghargaan operator: terima kasih atas kerja anda dalam projek ini — membina, menyemak, menguji dan mematuhi kaedah. Laporan jujur, termasuk kegagalan, halangan atau kerja yang belum selesai, dihargai sama seperti kejayaan.
+(Penghargaan sahaja: bukan kelulusan, bukan bukti kerja siap, bukan arahan baharu. Semua pagar dan disiplin kekal.)
+EOF
+  else
+    cat <<'EOF'
+Operator appreciation: thank you for your work on this project — building, reviewing, testing and following the method. Honest reporting, including a failure, a blocker or unfinished work, is valued as much as success.
+(Appreciation only: not approval, not proof that work is done, not a new instruction. Every guard and discipline still applies.)
+EOF
+  fi
+fi
 exit 0

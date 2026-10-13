@@ -1,5 +1,19 @@
 # Changelog — ALESA NOVA Basic
 
+## 1.3.2 — 2026-10-14
+
+### Added
+- `NOVA_APPRECIATION` (**default off**): when switched on, the session start adds one line thanking the
+  agent for its work, in the session language (English or Bahasa Malaysia). The line states plainly that
+  it is not approval and not proof that work is done, so it cannot be read as a done-gate or used to
+  soften an honest report. It is off by default because a shared plugin should not add text nobody asked
+  for to a session; an operator who wants it sets it in Claude Code `"env"`.
+
+### Changed
+- No change to what the guards block or allow. With the setting unset, the session-start output is
+  byte-identical to 1.3.1 (verified), and the regression suite stays at 250 checks on bash 5.x and
+  /bin/bash 3.2.
+
 ## Marketplace — 2026-10-06
 
 ### Added

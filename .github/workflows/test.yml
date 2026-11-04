@@ -44,3 +44,15 @@ jobs:
       - name: Hook regression suite (macOS /bin/bash 3.2)
         if: runner.os == 'macOS'
         run: /bin/bash tests/run-tests.sh
+
+      - name: No private content (leak scan)
+        if: matrix.os == 'ubuntu-latest'
+        env:
+          LEAK_FINGERPRINTS: ${{ secrets.LEAK_FINGERPRINTS }}
+        run: |
+          if [ -z "${LEAK_FINGERPRINTS:-}" ]; then
+            echo "::warning::LEAK_FINGERPRINTS secret not set (fork PR or unconfigured) — skipping private-content scan; a maintainer re-checks on merge."
+            exit 0
+          fi
+          printf '%s\n' "$LEAK_FINGERPRINTS" > "$RUNNER_TEMP/fingerprints.txt"
+          bash ci/check-no-private-content.sh . --fingerprints "$RUNNER_TEMP/fingerprints.txt"

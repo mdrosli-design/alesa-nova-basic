@@ -1,0 +1,17 @@
+# Sample fingerprints file — FORMAT REFERENCE ONLY (safe to commit; contains no real terms).
+#
+# The REAL fingerprints are PRIVATE. Never commit them. Supply them either:
+#   - locally:  check-no-private-content.sh . --fingerprints /path/to/private-fingerprints.txt
+#   - in CI:    store them in the LEAK_FINGERPRINTS repository secret (the workflow writes
+#               the secret to a temp file and passes it with --fingerprints).
+#
+# Format: one term per line.
+#   - default match = case-insensitive LITERAL
+#   - prefix `re:` for an extended-regex pattern
+#   - lines starting with # are comments
+#
+# Examples of the SHAPE only (replace with your own private terms in the real file):
+# internal-hostname-01
+# re:internal-[a-z0-9-]+\.example\.internal
+# SomeCustomerName
+# re:(^|[^[:alpha:]])privateslug([^[:alpha:]]|$)

@@ -26,6 +26,7 @@ agent can run commands and edit code. English and Bahasa Malaysia.
 | 🎓 | **Coach mode** | A learning output style: explains first, small steps, leaves the key part for you, checks understanding. |
 | 📝 | **AI-use report** | `/nova-report` — what the AI did, plus a disclosure statement to edit, for coursework and client work. |
 | 🩺 | **Doctor** | `/nova-doctor` — health check, a self-test proving the guards block on *this* machine, and a support report with no file contents or secrets. |
+| 📚 | **Lessons library** | `nova-pustaka` — engineering lessons from real work (symptom, cause, fix, how to verify; written in Bahasa Malaysia) that the agent searches before fixing an error or making a technical decision. Customer, person and server names removed. Grows with each release. |
 
 Every guard has a regression suite (`tests/run-tests.sh`, 250 checks) that runs on
 macOS (bash 3.2 and 5) and Linux — Ubuntu and Debian, x86-64 and ARM64 (the base of Raspberry Pi OS 64-bit

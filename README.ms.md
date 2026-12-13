@@ -27,6 +27,7 @@ di mana-mana sahaja ejen AI boleh menjalankan arahan dan mengubah kod. Bahasa In
 | 🎓 | **Mod Coach** | Gaya output untuk pelajar: terangkan dahulu, langkah kecil, bahagian penting ditinggalkan untuk anda, semak kefahaman. |
 | 📝 | **Laporan penggunaan AI** | `/nova-report` — apa yang dilakukan AI, berserta pernyataan pendedahan untuk disunting, bagi tugasan dan kerja klien. |
 | 🩺 | **Doktor** | `/nova-doctor` — semakan kesihatan, ujian kendiri yang membuktikan pagar menyekat di mesin *ini*, dan laporan sokongan tanpa kandungan fail atau rahsia. |
+| 📚 | **Pustaka pengajaran** | `nova-pustaka` — pengajaran kejuruteraan daripada kerja sebenar (gejala, punca, solusi, cara sahkan) yang ejen cari sebelum membaiki ralat atau membuat keputusan teknikal. Nama pelanggan, orang dan pelayan dibuang. Bertambah setiap keluaran. |
 
 Setiap pagar ada suite ujian regresi (`tests/run-tests.sh`, 250 semakan) yang
 dijalankan pada macOS (bash 3.2 dan 5) dan Linux — Ubuntu dan Debian, x86-64 dan ARM64 (asas Raspberry Pi

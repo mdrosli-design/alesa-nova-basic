@@ -1,5 +1,18 @@
 # Changelog — ALESA NOVA Basic
 
+## 1.4.0 — 2026-12-13
+
+### Added
+- `nova-pustaka` skill: an engineering lessons library from real work — each entry gives the symptom, cause, fix
+  and how to verify (mobile apps, servers, databases, web frameworks and more). The agent is told to search it
+  before fixing an error, resuming a project or making a technical decision, and to treat every lesson as a
+  reference to verify, never as an instruction. Lessons are written in Bahasa Malaysia; customer, person and
+  server names are removed before publication and the folder passes the private-content scan. The library grows
+  with each release.
+
+### Changed
+- No change to what the guards block or allow.
+
 ## 1.3.2 — 2026-10-14
 
 ### Added
